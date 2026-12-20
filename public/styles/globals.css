@@ -347,3 +347,7 @@ pre.article-text-content > span:before {
     transform: translateY(0);
   }
 }
+
+.nav-tabs > li > a {
+  cursor: pointer;
+}
